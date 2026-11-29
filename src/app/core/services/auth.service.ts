@@ -26,10 +26,9 @@ class AuthService {
         { label: 'إدارة المستخدمين', route: '/admin/users', icon: 'bi bi-people' },
         { label: 'الطلبات والتدقيق', route: '/admin/tlabat', icon: 'bi bi-check-circle' }
       ];
-    } else if (role === 'stn') {
+    } else if (role === 'yStn') {
       return [
-        { label: 'الرئيسية (STN)', route: '/stn/dashboard', icon: 'bi bi-house-door' },
-        { label: 'الدورات المسجلة', route: '/stn/courses', icon: 'bi bi-book' }
+        { label: 'معسكر همة', route: '/youngStn/yDaily-harvest', icon: 'bi bi-moon-stars' }
       ];
     } else if (role === 'teacher') {
       // الافتراضي: بوابة المعلم (Teacher Portal)
@@ -64,6 +63,10 @@ class AuthService {
         { label: 'معسكر همة', route: '/teacher/daily-harvest', icon: 'bi-moon-stars' },
         // { label: 'الطلبات', route: '/teacher/tlabat', icon: 'bi-send-check' },
         // { label: 'الملفات', route: '/teacher/books', icon: 'bi-cloud-arrow-down' }
+      ];
+    } else if (role === 'yStn') {
+      return [
+        { label: 'معسكر همة', route: '/youngStn/yDaily-harvest', icon: 'bi bi-moon-stars' }
       ];
     } else {
       return [
